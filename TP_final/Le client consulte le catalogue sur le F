@@ -1,0 +1,13 @@
+Le client consulte le catalogue sur le Front (Nginx).
+Le Front appelle le Back Flask pour récupérer les produits.
+Lorsqu’une commande est passée, le Back vérifie le stock.
+Si la commande est valide :
+– le Back met à jour la base JSON,
+– renvoie une réponse au client,
+– produit un événement Kafka order_validated.
+En cas d’erreur de stock :
+– un événement order_error est envoyé.
+Si le stock devient < 10 :
+– un événement stock_alert est généré.
+Le consumer Kafka ingère tous les événements vers HDFS.
+Spark lit les données stockées dans HDFS pour analyser les ventes, le chiffre d’affaires et les ruptures.

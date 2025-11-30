@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone X",
+    "description": "Écran OLED 6,1 pouces, 128 Go",
+    "price": 499.99,
+    "stock": 10,
+    "category": "Téléphones"
+  },
+  {
+    "id": 2,
+    "name": "Casque Bluetooth Pro",
+    "description": "Casque sans fil avec réduction de bruit",
+    "price": 89.9,
+    "stock": 5,
+    "category": "Audio"
+  },
+  {
+    "id": 3,
+    "name": "Écran 27\" 2K",
+    "description": "Écran PC 27 pouces 2560x1440",
+    "price": 189.0,
+    "stock": 20,
+    "category": "Écrans"
+  },
+  {
+    "id": 4,
+    "name": "Clavier mécanique",
+    "description": "Clavier gamer switchs rouges",
+    "price": 69.99,
+    "stock": 15,
+    "category": "Périphériques"
+  },
+  {
+    "id": 5,
+    "name": "Souris sans fil",
+    "description": "Souris ergonomique 6 boutons",
+    "price": 39.99,
+    "stock": 25,
+    "category": "Périphériques"
+  }
+]

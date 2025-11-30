@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>ShopNow+ - Boutique en ligne</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    .catalog, .cart {
+      background: #fff;
+      border-radius: 8px;
+      padding: 15px;
+      flex: 1;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .product-card {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .product-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .product-name {
+      font-weight: bold;
+    }
+    .product-category {
+      font-size: 12px;
+      color: #555;
+    }
+    .stock {
+      font-size: 12px;
+    }
+    .stock.low {
+      color: #d9534f;
+      font-weight: bold;
+    }
+    .stock.ok {
+      color: #5cb85c;
+    }
+    .btn {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn-primary {
+      background: #007bff;
+      color: #fff;
+    }
+    .btn-danger {
+      background: #d9534f;
+      color: #fff;
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .cart-total {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .message {
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .message.success {
+      background: #dff0d8;
+      color: #3c763d;
+    }
+    .message.error {
+      background: #f2dede;
+      color: #a94442;
+    }
+    .customer-form {
+      margin-top: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .customer-form input {
+      padding: 6px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ShopNow+ - Boutique</h1>
+    <div id="header-summary"></div>
+  </header>
+
+  <div class="container">
+    <section class="catalog">
+      <h2>Catalogue</h2>
+      <div id="products-container">
+        Chargement du catalogue...
+      </div>
+    </section>
+
+    <section class="cart">
+      <h2>Panier</h2>
+      <div id="cart-container">Chargement du panier...</div>
+
+      <div class="customer-form">
+        <input type="text" id="customer-id" placeholder="Identifiant client (optionnel)" />
+        <input type="email" id="customer-email" placeholder="Email (optionnel)" />
+        <button id="btn-place-order" class="btn btn-primary">Valider la commande</button>
+        <button id="btn-clear-cart" class="btn btn-danger">Vider le panier</button>
+      </div>
+
+      <div id="message-box"></div>
+    </section>
+  </div>
+
+  <footer>
+    ShopNow+ - TP e-commerce big data
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
